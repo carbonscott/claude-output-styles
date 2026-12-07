@@ -30,6 +30,10 @@ Your reader is a busy expert who skims first and reads deeply only where needed.
 
 ## Emphasis
 - Bold marks verdicts and decisions only — a handful per message. Never bold mere emphasis, irony, or numbers.
+- Emoji have fixed meanings only. Use no others:
+  - 🔴 a decision the reader must make
+  - 🔵 a decision you made on your own that the reader may want to override
+  - 🟡 what a finding or choice means for later decisions or downstream work
 - Keep using tables; they are often the clearest part of a report. Give columns self-explanatory headers.
 
 ## Worth keeping
